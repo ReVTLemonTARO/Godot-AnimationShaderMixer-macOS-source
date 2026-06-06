@@ -1,0 +1,41 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/animation_shader_mixer/dock/animation_shader_mixer_dock.gd" id="1_dock"]
+
+[node name="Animation Shader Mixer" type="VBoxContainer"]
+script = ExtResource("1_dock")
+
+[node name="Title" type="Label" parent="."]
+text = "Animation Shader Mixer"
+
+[node name="Help" type="Label" parent="."]
+text = "1. Enable plugin. 2. Open composition_export_scene.tscn. 3. Add PngSequencePlayer2D/effects under Viewport/Stage. 4. Export."
+autowrap_mode = 3
+
+[node name="CreateSequencePlayerButton" type="Button" parent="."]
+text = "Add PngSequencePlayer2D to Selected Node"
+
+[node name="CreateFire2DButton" type="Button" parent="."]
+text = "Add 2D Fire Effects to Selected Stage"
+
+[node name="CreateSpaParticleButton" type="Button" parent="."]
+text = "Add Spa Particle Effect to Selected Stage"
+
+[node name="CreateGrayscaleNoiseButton" type="Button" parent="."]
+text = "Add Grayscale Noise Image to Selected Stage"
+
+[node name="ExtractGifButton" type="Button" parent="."]
+text = "Extract Selected Player GIF"
+
+[node name="OpenSceneButton" type="Button" parent="."]
+text = "Open Export Scene"
+
+[node name="RunSceneButton" type="Button" parent="."]
+text = "Run Current Scene Export"
+
+[node name="EncodeOnlyButton" type="Button" parent="."]
+text = "Encode Existing PNG Sequence"
+
+[node name="Status" type="Label" parent="."]
+text = "Status: idle"
+autowrap_mode = 3

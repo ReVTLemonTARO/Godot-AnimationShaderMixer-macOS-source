@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://addons/animation_shader_mixer/nodes/effect_3d_viewport_2d.gd" id="1_viewport"]
+[ext_resource type="PackedScene" path="res://addons/animation_shader_mixer/scenes/fire_effect_3d.tscn" id="2_fire"]
+
+[node name="Fire3DAs2D" type="Sprite2D"]
+position = Vector2(512, 512)
+script = ExtResource("1_viewport")
+viewport_size = Vector2i(512, 512)
+effect_scene = ExtResource("2_fire")

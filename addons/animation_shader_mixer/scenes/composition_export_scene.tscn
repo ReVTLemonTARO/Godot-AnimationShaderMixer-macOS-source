@@ -1,0 +1,22 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/animation_shader_mixer/nodes/composition_exporter.gd" id="1_exporter"]
+
+[node name="CompositionExporter" type="SubViewportContainer"]
+custom_minimum_size = Vector2(1024, 1024)
+offset_right = 1024.0
+offset_bottom = 1024.0
+stretch = true
+script = ExtResource("1_exporter")
+
+[node name="Viewport" type="SubViewport" parent="."]
+disable_3d = true
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(1024, 1024)
+render_target_update_mode = 4
+
+[node name="Stage" type="Node2D" parent="Viewport"]
+
+[node name="ExportCamera2D" type="Camera2D" parent="Viewport"]
+position = Vector2(512, 512)
